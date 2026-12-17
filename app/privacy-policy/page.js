@@ -1,0 +1,3 @@
+import {Head,meta} from "@/components/ui";
+export const metadata=meta("Privacy policy | The Luz Solutions","Privacy policy for The Luz Solutions website.","/privacy-policy");
+export default function P(){return <><Head title="Privacy policy" text="How this website works." crumbs={[["Privacy policy","/privacy-policy"]]}/><div className="wrap sec max-w-3xl space-y-4"><p>The quote form does not store your details on this website. It prepares a WhatsApp message that you choose to send.</p><p>Details you send by WhatsApp or phone are used to respond to your enquiry. WhatsApp applies its own privacy terms. Some photos load from Unsplash, which receives standard browser request data.</p><p>To ask about your information, call 0902 047 1432.</p></div></>}

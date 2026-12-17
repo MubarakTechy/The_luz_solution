@@ -1,0 +1,3 @@
+import {Head,meta} from "@/components/ui";
+export const metadata=meta("Terms and conditions | The Luz Solutions","Terms and conditions for The Luz Solutions website.","/terms-and-conditions");
+export default function P(){return <><Head title="Terms and conditions" text="How this website works." crumbs={[["Terms and conditions","/terms-and-conditions"]]}/><div className="wrap sec max-w-3xl space-y-4"><p>Information on this website is general guidance, not a diagnosis of your equipment.</p><p>Sending an enquiry does not create a booking. Scope, price and timing are agreed directly with The Luz Solutions before work starts.</p></div></>}
