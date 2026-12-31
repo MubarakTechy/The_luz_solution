@@ -94,12 +94,12 @@ const testimonials = [
     detail: "Solar Installation · Abuja",
     initials: "MT",
   },
-  {
-    quote: "I appreciate the professionalism and patience throughout the plumbing work. The issue was properly addressed, and everything was checked before the team finished. I would gladly recommend their services.",
-    name: "Fatima S.",
-    detail: "Plumbing · Abuja",
-    initials: "FS",
-  },
+ {
+  quote: "I appreciate the professionalism and attention to detail throughout the AC installation. The team worked efficiently, tested everything properly, and made sure the system was running perfectly before finishing. I would gladly recommend their services.",
+  name: "Fatima S.",
+  detail: "AC Installation · Abuja",
+  initials: "FS",
+},
 
 ];
 
@@ -189,8 +189,8 @@ export default function HomeContent() {
               className="max-w-xl text-lg leading-relaxed text-white/85 md:text-xl"
             >
               Air conditioning installation, repair and servicing
-              for Abuja homes and businesses, with electrical,
-              plumbing and solar support from the same team.
+              for Abuja homes and businesses, with electrical
+               and solar support from the same team.
             </motion.p>
 
             <motion.div

@@ -129,7 +129,7 @@ export default function Layout({ children }) {
 
                   <p className="mt-4 max-w-xl text-sm leading-7 text-white/60 sm:text-base">
                     From air conditioning installation and repairs to
-                    electrical, plumbing and solar solutions, we are ready
+                    electrical and solar solutions, we are ready
                     to help with your next project.
                   </p>
                 </div>
